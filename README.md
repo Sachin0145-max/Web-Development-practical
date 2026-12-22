@@ -27,12 +27,12 @@ This repository contains the complete solution of the **Web Development Laborato
  
 | | |
 |---|---|
-| 👤 **Student Name** | `Your Name` |
-| 🎓 **Enrollment No.** | `Your Enrollment Number` |
+| 👤 **Student Name** | `Sachin Kumar` |
+| 🎓 **Enrollment No.** | `RU-26-00520` |
 | 📚 **Course** | Web Development: HTML, CSS, and JavaScript |
 | 🔢 **Course Code** | RU-100-01-00002-V2 |
 | 🏫 **University** | Rungta International Skills University, Bhilai |
-| 👩‍🏫 **Submitted To** | `Subject Teacher Name` |
+| 👩‍🏫 **Submitted To** | `Vikash Diliwar ` |
  
 ---
  
@@ -152,7 +152,7 @@ A calculator that performs the four basic operations.
 ---
  
 ### 🚀 Practical 5: College Event Website on GitHub Pages
-**Unit 5: Web Hosting and Deployment** · [`practical5/`](./practical5)
+**Unit 5: Web Hosting and Deployment** · [`practical5/`](index.html)
  
 A small multi-section event website, published online.
  
@@ -227,7 +227,7 @@ After completing these practicals, I can:
  
 ## 👨‍💻 Author
  
-**Your Name**
+**Sachi Kumar**
 B.Tech CSE · Rungta International Skills University, Bhilai
  
 [![GitHub](https://img.shields.io/badge/GitHub-your--username-181717?style=flat-square&logo=github)](https://github.com/your-username)
